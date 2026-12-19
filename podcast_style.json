@@ -1,0 +1,30 @@
+{
+ "brand": "VELOCITY TELUGU",
+ "language": "Telugu",
+ "native_label": "TELUGU",
+ "level": "A2",
+ "speaking": "matladutunnaru",
+ "listening": "vintunnaru",
+ "host1": "RAVI",
+ "host2": "ANITHA",
+ "site": "velocitytelugu.com",
+ "accent": [
+  255,
+  180,
+  90
+ ],
+ "accent2": [
+  235,
+  95,
+  45
+ ],
+ "text_keys": [
+  "target"
+ ],
+ "translit_key": "translit",
+ "script_font": "NotoSansTelugu-Bold.ttf",
+ "shape": true,
+ "rtl": false,
+ "spaced": true,
+ "lang_tag": "te"
+}
